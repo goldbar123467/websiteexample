@@ -1,0 +1,11 @@
+export { Hero } from "./Hero";
+export { About } from "./About";
+export { Services } from "./Services";
+export { ROICalculator } from "./ROICalculator";
+export { SidingConfigurator } from "./SidingConfigurator";
+export { Portfolio } from "./Portfolio";
+export { Testimonials } from "./Testimonials";
+export { WhyChooseUs } from "./WhyChooseUs";
+export { ServiceArea } from "./ServiceArea";
+export { Contact } from "./Contact";
+export { Footer } from "./Footer";
